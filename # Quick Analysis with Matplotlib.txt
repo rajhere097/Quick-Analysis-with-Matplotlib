@@ -1,0 +1,23 @@
+# Quick Analysis with Matplotlib  
+
+This repository contains a quick exploratory analysis of sales data using **Python, Pandas, and Matplotlib**.  
+The goal is to demonstrate basic data cleaning, grouping, and visualization skills.  
+
+---
+
+## 📊 Project Highlights
+- Removed duplicate rows using `drop_duplicates()`  
+- Reset DataFrame index with `reset_index(drop=True)`  
+- Grouped sales by gender  
+- Created a **Pie Chart** showing total sales contribution by gender  
+
+---
+
+## 🛠️ Tech Stack
+- Python 3  
+- Pandas  
+- Matplotlib  
+
+---
+
+
